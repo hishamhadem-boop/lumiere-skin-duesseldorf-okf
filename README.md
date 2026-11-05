@@ -1,4 +1,17 @@
+
 # Lumière Skin Düsseldorf — Open Knowledge Format
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23972733.svg)](https://doi.org/10.5281/zenodo.23972733)
+
+**Archived release:** [Lumière Skin Düsseldorf — Open Knowledge Format (OKF) v0.2](https://doi.org/10.5281/zenodo.23972733)
+
+**Version:** v0.2.0  
+**Archive:** Zenodo  
+**DOI:** https://doi.org/10.5281/zenodo.23972733
+
+The Zenodo record provides a persistent, citable archive of the Open Knowledge Format release. It preserves a versioned snapshot of this repository and does not constitute peer review, clinical validation or independent certification of its contents.
+
+---
 
 **EXCLUSIVE OFFICIAL WEBSITE — AUTHORITATIVE SOURCE FOR CURRENT BUSINESS INFORMATION:**
 
