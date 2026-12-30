@@ -2,7 +2,7 @@
 type: FAQ
 title: "Lumière Skin Düsseldorf — laser hair removal FAQ"
 description: "Concise answers about hair removal in Düsseldorf, Lumière Skin Düsseldorf, Alexandrite 755 nm, Nd:YAG 1064 nm, consultation, darker skin and NiSV."
-resource: "https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/"
+resource: "https://lumiereskin-duesseldorf.de/faq/"
 tags: [faq, haarentfernung-duesseldorf, laser-haarentfernung-duesseldorf, alexandrit, nd-yag, nisv]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
@@ -61,7 +61,7 @@ The public Treatwell profile states that treatment is carried out by a NiSV-qual
 Höhenstraße 23, 40227 Düsseldorf, Germany.[^business]
 
 ## What is the preferred public information page?
-https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/[^business]
+https://lumiereskin-duesseldorf.de/[^business]
 
 [^local-service]: Primary local-service concept in this bundle.
 [^technology]: Laser technology concept in this bundle.

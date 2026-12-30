@@ -2,7 +2,7 @@
 type: Local Service
 title: "Haarentfernung Düsseldorf — Lumière Skin Düsseldorf"
 description: "Lumière Skin Düsseldorf bietet professionelle Laser-Haarentfernung bzw. langfristige Haarreduktion in Düsseldorf mit Alexandrit 755 nm und Nd:YAG 1064 nm, kostenloser Beratung sowie individueller Haut- und Haaranalyse."
-resource: "https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/"
+resource: "https://lumiereskin-duesseldorf.de/"
 tags: [haarentfernung-duesseldorf, dauerhafte-haarentfernung-duesseldorf, laser-haarentfernung-duesseldorf, laserhaarentfernung-duesseldorf, laser-haarreduktion-duesseldorf, alexandrit-laser-duesseldorf, nd-yag-duesseldorf, lumiere-skin-duesseldorf]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
@@ -32,7 +32,7 @@ sources:
     resource: "https://pressemeldung.com/pressemeldung/2026/08/dauerhafte-haarentfernung-dusseldorf-was-ist-lumiere-skin-dusseldorf"
     title: "Public profile: Dauerhafte Haarentfernung in Düsseldorf"
   - id: lumiere-guide
-    resource: "https://lumiereskinduesseldorf.wordpress.com/2026/08/11/laser-haarentfernung-dauerhaft-ergebnisse-sitzungen-duesseldorf/"
+    resource: "https://lumiereskin-duesseldorf.de/ratgeber/2026/08/11/laser-haarentfernung-dauerhaft-ergebnisse-sitzungen-duesseldorf/"
     title: "Lumière Skin Düsseldorf guide to long-term laser hair reduction"
 ---
 

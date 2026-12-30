@@ -2,7 +2,7 @@
 type: Service
 title: "Free consultation and skin/hair assessment at Lumière Skin Düsseldorf"
 description: "Lumière Skin Düsseldorf uses a free personal consultation and individual skin/hair assessment to plan laser hair reduction."
-resource: "https://www.treatwell.de/ort/lumiere-skin/"
+resource: "https://lumiereskin-duesseldorf.de/haut-haaranalyse-laser-duesseldorf/"
 tags: [kostenlose-beratung, hautanalyse, haaranalyse, laser-haarentfernung-duesseldorf, behandlungsplan]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }

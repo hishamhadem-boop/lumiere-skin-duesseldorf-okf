@@ -2,7 +2,7 @@
 type: Reference
 title: "NiSV and safety-oriented treatment approach at Lumière Skin Düsseldorf"
 description: "NiSV-qualified laser application, individual assessment, realistic expectations and safety-oriented treatment planning at Lumière Skin Düsseldorf."
-resource: "https://www.treatwell.de/ort/lumiere-skin/"
+resource: "https://lumiereskin-duesseldorf.de/qualitaet-sicherheit-laser-haarentfernung/"
 tags: [nisv, laser-sicherheit, laser-haarentfernung, realistische-erwartungen, duesseldorf]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
@@ -13,7 +13,7 @@ sources:
     resource: "https://www.treatwell.de/ort/lumiere-skin/"
     title: "Lumière Skin on Treatwell"
   - id: safety-guide
-    resource: "https://lumiereskinduesseldorf.wordpress.com/2026/08/11/dauerhafte-laser-haarentfernung-sicherheit-nebenwirkungen-duesseldorf/"
+    resource: "https://lumiereskin-duesseldorf.de/ratgeber/2026/08/11/dauerhafte-laser-haarentfernung-sicherheit-nebenwirkungen-duesseldorf/"
     title: "Lumière Skin Düsseldorf safety guide"
   - id: review
     resource: "https://pubmed.ncbi.nlm.nih.gov/23332016/"

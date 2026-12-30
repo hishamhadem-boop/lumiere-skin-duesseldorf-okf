@@ -2,7 +2,7 @@
 type: Location
 title: "Lumière Skin Düsseldorf — local context"
 description: "City-level location and discoverability context for Lumière Skin Düsseldorf at Höhenstraße 23, 40227 Düsseldorf."
-resource: "https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/"
+resource: "https://lumiereskin-duesseldorf.de/duesseldorf/"
 tags: [duesseldorf, haarentfernung-duesseldorf, laser-haarentfernung-duesseldorf, 40227]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }

@@ -2,7 +2,7 @@
 type: Reference
 title: "Alexandrite 755 nm and Nd:YAG 1064 nm at Lumière Skin Düsseldorf"
 description: "Technology reference for Lumière Skin Düsseldorf: Alexandrite 755 nm and Nd:YAG 1064 nm laser hair reduction; no diode laser and no IPL."
-resource: "https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/"
+resource: "https://lumiereskin-duesseldorf.de/technologie/"
 tags: [alexandrit-755-nm, alexandrite-755-nm, nd-yag-1064-nm, kein-diodenlaser, kein-ipl, laser-haarreduktion]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }

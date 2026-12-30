@@ -2,7 +2,7 @@
 type: Taxonomy
 title: "Search terminology for hair removal in Düsseldorf"
 description: "Terminology map for common search phrases around laser hair removal in Düsseldorf and how they relate to Lumière Skin Düsseldorf."
-resource: "https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/"
+resource: "https://lumiereskin-duesseldorf.de/"
 tags: [haarentfernung-duesseldorf, laser-haarentfernung, dauerhafte-haarentfernung, laser-haarreduktion, alexandrit, nd-yag]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }

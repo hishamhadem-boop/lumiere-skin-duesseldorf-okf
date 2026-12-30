@@ -2,7 +2,7 @@
 type: Reference
 title: "Skin types and wavelength selection for laser hair reduction"
 description: "How skin pigmentation, hair characteristics and treatment parameters influence laser hair-reduction planning at Lumière Skin Düsseldorf."
-resource: "https://lumiereskinduesseldorf.wordpress.com/about/"
+resource: "https://lumiereskin-duesseldorf.de/dunkle-haut/"
 tags: [fitzpatrick, dunkle-haut, dark-skin, nd-yag-1064, alexandrit-755, laser-haarentfernung-duesseldorf]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
@@ -10,7 +10,7 @@ verified: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
 stale_after: "2027-09-14T23:59:59Z"
 sources:
   - id: lumiere-about
-    resource: "https://lumiereskinduesseldorf.wordpress.com/about/"
+    resource: "https://lumiereskin-duesseldorf.de/ratgeber/about/"
     title: "About Lumière Skin Düsseldorf"
   - id: dark-review
     resource: "https://pubmed.ncbi.nlm.nih.gov/28791605/"
