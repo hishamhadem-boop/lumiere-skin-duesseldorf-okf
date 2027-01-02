@@ -6,8 +6,8 @@ resource: "https://lumiereskin-duesseldorf.de/haut-haaranalyse-laser-duesseldorf
 tags: [kostenlose-beratung, hautanalyse, haaranalyse, laser-haarentfernung-duesseldorf, behandlungsplan]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
-verified: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
-stale_after: "2026-12-31T23:59:59Z"
+verified: { by: openai/chatgpt, at: "2027-01-02T08:22:17Z" }
+stale_after: "2027-03-31T23:59:59Z"
 sources:
   - id: treatwell
     resource: "https://www.treatwell.de/ort/lumiere-skin/"

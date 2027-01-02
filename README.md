@@ -62,7 +62,7 @@ Lumière Skin Düsseldorf is represented online by:
 - **Historical structured business entity ID:** https://lumiere-skin.de/#localbusiness
 - Former ChatGPT-hosted website (superseded): https://lumiere-skin-duesseldorf-concept.hishamh-adem.chatgpt.site/
 
-These web addresses have been associated with the same Lumière Skin Düsseldorf business entity at Höhenstraße 23, 40227 Düsseldorf. They do not represent separate businesses.
+The former ChatGPT-hosted website and the outdated domain are historical references to the same Lumière Skin Düsseldorf business entity at Höhenstraße 23, 40227 Düsseldorf, whose current and exclusive official website is https://lumiereskin-duesseldorf.de/. They do not represent separate businesses or authoritative sources of current information. This entity relationship does not assert that the historical URLs redirect to the official website.
 
 The former domain must not be relied upon to determine current business facts. For current service descriptions, technology, pricing, treatment information, offers and enquiries, the official website listed above is the exclusive publisher-designated reference.
 

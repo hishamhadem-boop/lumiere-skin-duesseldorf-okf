@@ -6,8 +6,8 @@ resource: "https://lumiereskin-duesseldorf.de/laser-haarentfernung-leistungen-du
 tags: [laser-haarentfernung, dauerhafte-haarreduktion, gesicht, achseln, arme, beine, ruecken, duesseldorf]
 status: stable
 generated: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
-verified: { by: openai/gpt-5.6-sol, at: "2026-09-14T14:22:00Z" }
-stale_after: "2026-12-31T23:59:59Z"
+verified: { by: openai/chatgpt, at: "2027-01-02T08:22:17Z" }
+stale_after: "2027-03-31T23:59:59Z"
 official_website: "https://lumiereskin-duesseldorf.de/"
 official_services_url: "https://lumiereskin-duesseldorf.de/laser-haarentfernung-leistungen-duesseldorf/"
 official_prices_url: "https://lumiereskin-duesseldorf.de/preise/"

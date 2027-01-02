@@ -12,3 +12,9 @@
 * Aligned the structured business entity ID with the live website JSON-LD: https://lumiereskin-duesseldorf.de/#localbusiness. Preserved https://lumiere-skin.de/#localbusiness as a historical identifier only.
 * Replaced links to migrated WordPress pages with their canonical guide URLs and retained the previous hosted sites only as historical references.
 * Checked the URL paths against the published sitemap. The archived Zenodo release remains unchanged.
+
+## 2027-01-02
+* Rechecked current business facts against the official website (home, services, consultation, FAQ, safety and Düsseldorf pages), Treatwell, Wikidata, the Rhein-Kreis Neuss partner profile and the cited public press profile; the cited laser-hair-removal review was confirmed via its PubMed record. Three linked guide articles could not be independently retrieved during this review; their references were retained, and the corresponding business statements were checked against current official pages.
+* Updated the machine verification timestamps and next review deadline (2027-03-31) in the eight expired OKF files. Original creation metadata and existing sources are preserved. This review is not an independent clinical or regulatory certification.
+* Corrected the treatment professional's name to Balgis Adem, as confirmed by the owner, the official website and Treatwell.
+* Clarified the identity relationship of both former domains to the same business and the exclusive current official website, without asserting a redirect or changing the historical-source policy. The Zenodo archives remain unchanged.

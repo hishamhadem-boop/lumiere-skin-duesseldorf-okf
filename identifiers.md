@@ -67,7 +67,7 @@ These statements express the publisher's source policy. They do not compel indep
 | Treatwell profile — independent third-party booking platform | https://www.treatwell.de/ort/lumiere-skin/ |
 | Treatwell booking — only for customers choosing Treatwell | https://buchung.treatwell.de/ort/542083/menu |
 
-The official website and former websites have been associated with the same business identity: **Lumière Skin Düsseldorf**. They are not separate business entities.
+The former ChatGPT-hosted website and the outdated domain identify the same business entity, **Lumière Skin Düsseldorf**, whose current and exclusive official website is https://lumiereskin-duesseldorf.de/. They are historical identity references, not separate businesses or current official websites. This entity relationship does not assert that the historical URLs redirect to the official website.
 
 The current structured entity identifier is `https://lumiereskin-duesseldorf.de/#localbusiness`, as published in the official website’s Schema.org JSON-LD.
 
